@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — JavaQuest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">Java<span>Quest</span></a>
+    <div id="topActions" class="nav-actions"></div>
+  </header>
+
+  <main class="auth-wrap">
+    <form class="auth-card" id="authForm" data-mode="login">
+      <div class="eyebrow">LOGIN PAGE</div>
+      <h1>JavaQuest Login</h1>
+      <p class="muted">Select your role to enter your dedicated house.</p>
+      <div class="field">
+        <label for="uName">Username / Name</label>
+        <input id="uName" name="name" required placeholder="Enter your username" />
+      </div>
+      <div class="field">
+        <label for="uPass">Password</label>
+        <input id="uPass" name="password" type="password" required minlength="3" placeholder="Enter password" />
+      </div>
+      <div class="field">
+        <label for="uRole">Role</label>
+        <select id="uRole" name="role">
+          <option value="student">Student</option>
+          <option value="lecturer">Lecturer</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary full">Enter House</button>
+      <p class="small">No account yet? <a class="card-link" href="register.html">Register here</a></p>
+      <p class="small"><a class="card-link" href="index.html">← Back to Home</a></p>
+    </form>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

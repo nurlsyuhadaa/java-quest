@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — JavaQuest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">Java<span>Quest</span></a>
+    <div id="topActions" class="nav-actions"></div>
+  </header>
+
+  <main class="auth-wrap">
+    <form class="auth-card" id="authForm" data-mode="register">
+      <div class="eyebrow">REGISTER PAGE</div>
+      <h1>JavaQuest Register</h1>
+      <p class="muted">Create an account and enter your dedicated house.</p>
+      <div class="field">
+        <label for="uFullName">Full Name</label>
+        <input id="uFullName" name="fullname" required placeholder="Enter your full name" />
+      </div>
+      <div class="field">
+        <label for="uName">Username / Name</label>
+        <input id="uName" name="name" required placeholder="Enter your username" />
+      </div>
+      <div class="field">
+        <label for="uEmail">Email</label>
+        <input id="uEmail" name="email" type="email" required placeholder="name@example.com" />
+      </div>
+      <div class="field">
+        <label for="uPass">Password</label>
+        <input id="uPass" name="password" type="password" required minlength="3" placeholder="Enter password" />
+      </div>
+      <div class="field">
+        <label for="uRole">Role</label>
+        <select id="uRole" name="role">
+          <option value="student">Student</option>
+          <option value="lecturer">Lecturer</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary full">Register & Enter House</button>
+      <p class="small">Already have an account? <a class="card-link" href="login.html">Login here</a></p>
+      <p class="small"><a class="card-link" href="index.html">← Back to Home</a></p>
+    </form>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
