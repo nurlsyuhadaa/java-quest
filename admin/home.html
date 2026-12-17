@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin House — JavaQuest</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="home.html" class="brand">Java<span>Quest</span> · Admin House</a>
+    <nav class="nav-links" id="adminNav">
+      <button type="button" class="active" data-tab="home">Home</button>
+      <button type="button" data-tab="users">User Management</button>
+      <button type="button" data-tab="content">Notes & Video Management</button>
+      <a href="../index.html">Login Page</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="btn btn-primary" id="logoutBtn">Log out</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <div class="eyebrow">ADMIN PAGE SITEMAP · RUMAH ADMIN</div>
+      <h1 id="adminGreeting">Admin Home</h1>
+      <p class="muted">Manage users and notes, quiz & video resources.</p>
+    </div>
+
+    <!-- HOME -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="grid two">
+        <div class="card"><span class="pill">ADMIN HOME</span><h3>System Overview</h3><p class="muted">Use User Management and Notes & Video Management tabs above.</p></div>
+        <div class="card"><span class="pill">LOGIN PAGE</span><h3>Return to Login Page</h3><a href="../index.html" class="btn btn-ghost">Go to Login Page</a></div>
+      </div>
+    </section>
+
+    <!-- USER MANAGEMENT: view user, add user, edit user, remove user -->
+    <section id="tab-users" class="tab-panel">
+      <div class="card">
+        <span class="pill">USER MANAGEMENT</span>
+        <h3>View, Add, Edit & Remove User</h3>
+        <div class="field">
+          <label for="newUserName">Username</label>
+          <input id="newUserName" placeholder="e.g. student02" />
+        </div>
+        <div class="field">
+          <label for="newUserRole">Role</label>
+          <select id="newUserRole">
+            <option value="student">student</option>
+            <option value="lecturer">lecturer</option>
+            <option value="admin">admin</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-primary" id="addUserBtn">Add User</button>
+        <div class="table-wrap" style="margin-top: 1rem;">
+          <table class="table">
+            <thead><tr><th>User</th><th>Role</th><th>Actions</th></tr></thead>
+            <tbody id="adminUsersBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTES AND VIDEO MANAGEMENT: view, add, edit, delete notes, quiz and video -->
+    <section id="tab-content" class="tab-panel">
+      <div class="card">
+        <span class="pill">NOTES AND VIDEO MANAGEMENT</span>
+        <h3>View, Add, Edit & Delete Notes, Quiz and Video</h3>
+        <div class="field">
+          <label for="itemCategory">Category</label>
+          <select id="itemCategory">
+            <option value="Notes">Notes</option>
+            <option value="Quiz">Quiz</option>
+            <option value="Video">Video</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="itemTitle">Title</label>
+          <input id="itemTitle" placeholder="e.g. Java Inheritance Notes" />
+        </div>
+        <button type="button" class="btn btn-primary" id="addContentBtn">Add Item</button>
+        <div class="table-wrap" style="margin-top: 1rem;">
+          <table class="table">
+            <thead><tr><th>Category</th><th>Title</th><th>Actions</th></tr></thead>
+            <tbody id="adminContentBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

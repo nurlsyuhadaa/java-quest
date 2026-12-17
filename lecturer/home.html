@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecturer House — JavaQuest</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="home.html" class="brand">Java<span>Quest</span> · Lecturer House</a>
+    <nav class="nav-links" id="lecturerNav">
+      <button type="button" class="active" data-tab="dashboard">Dashboard</button>
+      <button type="button" data-tab="materials">Materials</button>
+      <button type="button" data-tab="questions">Questions</button>
+      <button type="button" data-tab="students">Students</button>
+      <button type="button" data-tab="challenges">Challenges</button>
+      <button type="button" data-tab="performance">Performance</button>
+      <button type="button" data-tab="leaderboard">Leaderboard</button>
+      <button type="button" data-tab="settings">Account Settings</button>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="btn btn-primary" id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <div class="eyebrow">LECTURER SITEMAP · RUMAH LECTURER</div>
+      <h1 id="lecturerGreeting">Lecturer Dashboard</h1>
+      <p class="muted">Overview, Statistics, and Recent Activities.</p>
+    </div>
+
+    <!-- DASHBOARD: Overview, Statistics, Recent Activities -->
+    <section id="tab-dashboard" class="tab-panel active">
+      <div class="grid three">
+        <div class="card"><span class="pill">OVERVIEW</span><h3>Active Classes</h3><h2>2 Classes</h2></div>
+        <div class="card"><span class="pill">STATISTICS</span><h3>Avg Quiz Score</h3><h2>82%</h2></div>
+        <div class="card"><span class="pill">RECENT ACTIVITIES</span><h3>Recent Submissions</h3><h2>14 Completed</h2></div>
+      </div>
+    </section>
+
+    <!-- MANAGE LEARNING MATERIALS: Notes, Videos, Add/Edit/Delete -->
+    <section id="tab-materials" class="tab-panel">
+      <div class="card">
+        <span class="pill">MANAGE LEARNING MATERIALS</span>
+        <h3>Manage Notes & Videos (Add / Edit / Delete)</h3>
+        <div class="field">
+          <label for="matType">Type</label>
+          <select id="matType">
+            <option value="Note">Manage Notes</option>
+            <option value="Video">Manage Videos</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="matTitle">Material Title</label>
+          <input id="matTitle" placeholder="e.g. Topic 3 Conditional Notes" />
+        </div>
+        <button type="button" class="btn btn-primary" id="addMatBtn">Add Material</button>
+        <div id="matList" class="grid two" style="margin-top: 1rem;"></div>
+      </div>
+    </section>
+
+    <!-- QUESTION MANAGEMENT: Create, Edit, Delete -->
+    <section id="tab-questions" class="tab-panel">
+      <div class="card">
+        <span class="pill">QUESTION MANAGEMENT</span>
+        <h3>Create, Edit & Delete Questions</h3>
+        <div class="field">
+          <label for="qText">Question</label>
+          <input id="qText" placeholder="Enter Java question" />
+        </div>
+        <button type="button" class="btn btn-primary" id="addQBtn">Create Question</button>
+        <ul id="qList" style="list-style: none; margin-top: 1rem; display: grid; gap: 0.6rem;"></ul>
+      </div>
+    </section>
+
+    <!-- STUDENT MANAGEMENT: Student List, Student Profile, Student Progress -->
+    <section id="tab-students" class="tab-panel">
+      <div class="card table-wrap">
+        <span class="pill">STUDENT MANAGEMENT</span>
+        <h3>Student List, Profile & Progress</h3>
+        <table class="table" style="margin-top: 0.75rem;">
+          <thead><tr><th>Student List</th><th>Profile</th><th>Progress</th></tr></thead>
+          <tbody>
+            <tr><td>Alya</td><td>ID: ST01 · Year 1</td><td>85% (4/5 Topics)</td></tr>
+            <tr><td>Daniel</td><td>ID: ST02 · Year 1</td><td>72% (3/5 Topics)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CHALLENGE MANAGEMENT: Create, Assign, Manage -->
+    <section id="tab-challenges" class="tab-panel">
+      <div class="card">
+        <span class="pill">CHALLENGE MANAGEMENT</span>
+        <h3>Create, Assign & Manage Challenges</h3>
+        <div class="field">
+          <label for="chTitle">Challenge Title</label>
+          <input id="chTitle" placeholder="e.g. Loop Sum Challenge" />
+        </div>
+        <button type="button" class="btn btn-primary" id="addChBtn">Create & Assign Challenge</button>
+        <ul id="chList" style="list-style: none; margin-top: 1rem; display: grid; gap: 0.6rem;"></ul>
+      </div>
+    </section>
+
+    <!-- PERFORMANCE MONITORING: Quiz Results, Coding Scores, Class Performance -->
+    <section id="tab-performance" class="tab-panel">
+      <div class="grid three">
+        <div class="card"><span class="pill">QUIZ RESULTS</span><h3>Mean Quiz</h3><h2>81.5%</h2></div>
+        <div class="card"><span class="pill">CODING SCORES</span><h3>Mean Coding</h3><h2>86 / 100</h2></div>
+        <div class="card"><span class="pill">CLASS PERFORMANCE</span><h3>Pass Rate</h3><h2>94%</h2></div>
+      </div>
+    </section>
+
+    <!-- LEADERBOARD: Class Ranking, Student Point, Student Achievements -->
+    <section id="tab-leaderboard" class="tab-panel">
+      <div class="card table-wrap">
+        <span class="pill">LEADERBOARD</span>
+        <h3>Class Ranking, Student Points & Achievements</h3>
+        <table class="table" style="margin-top: 0.75rem;">
+          <thead><tr><th>Class Ranking</th><th>Student</th><th>Student Point</th><th>Achievements</th></tr></thead>
+          <tbody>
+            <tr><td>#1</td><td>Alya</td><td>420 XP</td><td>Java Star & Code Ace</td></tr>
+            <tr><td>#2</td><td>Daniel</td><td>360 XP</td><td>Fast Learner</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ACCOUNT SETTINGS: Lecturer Profile, Change Password, Logout -->
+    <section id="tab-settings" class="tab-panel">
+      <div class="card">
+        <span class="pill">ACCOUNT SETTINGS</span>
+        <h3>Lecturer Profile & Change Password</h3>
+        <div class="field">
+          <label for="lecPass">Change Password</label>
+          <input id="lecPass" type="password" placeholder="New password" />
+        </div>
+        <button type="button" class="btn btn-primary" id="saveLecPassBtn">Update Password</button>
+        <p id="lecPassMsg" class="muted"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="lecturer.js"></script>
+</body>
+</html>
