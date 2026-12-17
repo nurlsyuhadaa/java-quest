@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaQuest — Quizizz by Topic</title>
+  <style>
+    :root {
+      --bg: #0d0d1a;
+      --card: #16162a;
+      --border: #2b2b4a;
+      --accent: #7c3aed;
+      --accent-hover: #6d28d9;
+      --text: #f4f4f8;
+      --muted: #a8a8c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #121224;
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span { color: #8b5cf6; }
+    .back-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .back-link:hover { color: var(--text); }
+
+    main {
+      flex: 1;
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.8rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .topic-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .topic-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #c4b5fd;
+      background: #232340;
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+    .topic-card h2 {
+      margin: 6px 0 4px;
+      font-size: 1.15rem;
+    }
+    .topic-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn:hover { background: var(--accent-hover); }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/student/home.html" class="brand">Java<span>Quest</span></a>
+    <a href="/student/home.html" class="back-link">← Kembali ke Home</a>
+  </header>
+
+  <main>
+    <h1>Quizizz Mengikut Topik</h1>
+    <p class="subtitle">Pilih topik Java di bawah untuk mula menjawab kuiz di Quizizz.</p>
+
+    <div class="grid">
+      <!-- Topik 1 -->
+      <div class="topic-card">
+        <div>
+          <span class="topic-tag">Topic 1</span>
+          <h2>Introduction to Java &amp; Data Types</h2>
+          <p>Asas sintaks Java, pemboleh ubah (variables), dan jenis data (int, String, boolean, double).</p>
+        </div>
+        <a class="btn" href="https://play.blooket.com/play?hwId=6b238ffe89d4d196ce8af6cb" target="_blank" rel="noopener">Mula 🎮</a>
+      </div>
+
+      <!-- Topik 2 -->
+      <div class="topic-card">
+        <div>
+          <span class="topic-tag">Topic 2</span>
+          <h2>Operators &amp; Input / Output</h2>
+          <p>Operasi aritmetik, perbandingan, Scanner, dan System.out.println.</p>
+        </div>
+        <a class="btn" href="LINK_QUIZIZZ_TOPIK_2" target="_blank" rel="noopener">Mula 🎮</a>
+      </div>
+
+      <!-- Topik 3 -->
+      <div class="topic-card">
+        <div>
+          <span class="topic-tag">Topic 3</span>
+          <h2>Control Structures (If-Else &amp; Switch)</h2>
+          <p>Percabangan syarat menggunakan if, else if, else, dan switch-case.</p>
+        </div>
+        <a class="btn" href="LINK_QUIZIZZ_TOPIK_3" target="_blank" rel="noopener">Mula 🎮 ↗</a>
+      </div>
+
+      <!-- Topik 4 -->
+      <div class="topic-card">
+        <div>
+          <span class="topic-tag">Topic 4</span>
+          <h2>Loops (For, While, Do-While)</h2>
+          <p>Gelung pengulangan, break, continue, dan nested loops.</p>
+        </div>
+        <a class="btn" href="LINK_QUIZIZZ_TOPIK_4" target="_blank" rel="noopener">Mula 🎮 ↗</a>
+      </div>
+
+      <!-- Topik 5 -->
+      <div class="topic-card">
+        <div>
+          <span class="topic-tag">Topic 5</span>
+          <h2>Arrays &amp; Methods</h2>
+          <p>Menyimpan senarai data dalam array serta mencipta dan memanggil method.</p>
+        </div>
+        <a class="btn" href="LINK_QUIZIZZ_TOPIK_5" target="_blank" rel="noopener">Mula 🎮 ↗</a>
+      </div>
+
+      <!-- Topik 6 -->
+      <div class="topic-card">
+        <div>
+          <span class="topic-tag">Topic 6</span>
+          <h2>Object-Oriented Programming (OOP)</h2>
+          <p>Class, Object, Constructor, Inheritance, Encapsulation, dan Polymorphism.</p>
+        </div>
+        <a class="btn" href="LINK_QUIZIZZ_TOPIK_6" target="_blank" rel="noopener">Mula 🎮 ↗</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
